@@ -1,0 +1,5 @@
+1.	Computer Graphics: Principles and Practices(2nd Edition) Pg.90 Fig.3.21
+2.	For information on how decision parameters work: 
+	a) https://medium.com/geekculture/bresenhams-line-drawing-algorithm-2e0e953901b3
+	b) Provided reading.pdf
+	c) Provided Example-report.pdf
