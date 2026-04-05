@@ -14,3 +14,6 @@ Built for COSC 4370 (Computer Graphics) at the University of Houston.
 - `main.cpp` — Ellipse rasterization logic
 - `BMP.h` — BMP image creation utilities
 - `Report.pdf` — Implementation writeup with output
+
+## Output
+![Ellipse rasterization](result.png)
