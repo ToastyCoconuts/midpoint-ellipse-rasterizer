@@ -1,3 +1,16 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-24ddc0f5d75046c5622901739e7c5dd533143b0c8e959d652212380cedb1ea36.svg)](https://classroom.github.com/a/tTQQ3eUh)
-# Homework-1
-Name: Samuel Heng, Student ID: 1580496
+# Midpoint Ellipse Rasterizer
+
+Implements the midpoint ellipse algorithm to rasterize an ellipse defined by (x/16)² + (y/8)² = 45² onto a 1500x1500 BMP canvas. Only the right half (x ≥ 0) is rendered.
+
+Built for COSC 4370 (Computer Graphics) at the University of Houston.
+
+## Concepts
+- Midpoint ellipse algorithm
+- Decision parameter-based pixel plotting
+- BMP file generation from scratch
+- Symmetry-based rasterization
+
+## Files
+- `main.cpp` — Ellipse rasterization logic
+- `BMP.h` — BMP image creation utilities
+- `Report.pdf` — Implementation writeup with output
